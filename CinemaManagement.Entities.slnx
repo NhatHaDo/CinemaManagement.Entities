@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CinemaManagement.BLL/CinemaManagement.BLL.csproj" />
+  <Project Path="CinemaManagement.DAL/CinemaManagement.DAL.csproj" />
+  <Project Path="CinemaManagement.Entities/CinemaManagement.Entities.csproj" />
+  <Project Path="CinemaManagement.UI/CinemaManagement.UI.csproj" Id="d50414e5-592a-4912-942b-f0a002b1e0f9" />
+</Solution>
